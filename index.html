@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Byoshin — Kadran planlayıcı ve müşteri takibi</title>
+    <meta
+      name="description"
+      content="Byoshin: kadran günlük planlayıcı, üyelik, ödeme, ölçüm, yedi meslek modu. Apple Watch ve widget. 14 gün ücretsiz deneme. Veriler cihazınızda."
+    />
+    <meta property="og:title" content="Byoshin" />
+    <meta
+      property="og:description"
+      content="Your day on a dial. Memberships, payments, and profession-aware wording — on device."
+    />
+    <meta property="og:url" content="https://byoshin.com/" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://byoshin.com/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true"></span>
+          Byoshin
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#dials" data-i18n="nav.dials">Kadranlar</a>
+          <a href="#features" data-i18n="nav.features">Özellikler</a>
+          <a href="#gallery" data-i18n="nav.gallery">Ekranlar</a>
+          <a href="#trial" data-i18n="nav.trial">Deneme</a>
+          <a href="#contact" data-i18n="nav.contact">İletişim</a>
+        </nav>
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow" data-i18n="hero.eyebrow">Byoshin</span>
+            <h1 data-i18n="hero.title">Gününüz bir kadranda. İşiniz tek masada.</h1>
+            <p class="lead" data-i18n="hero.lead">
+              Antrenör, öğretmen, sağlıkçı, avukat, danışman ve serbest çalışanlar için
+              üyelik, ödeme, ölçüm ve günlük plan. Saat kadranı şeklinde planlayıcı; Apple
+              Watch ve widget ile yanınızda.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#dials" data-i18n="hero.cta"
+                >Kadranları görün</a
+              >
+              <a class="btn btn-ghost" href="#trial" data-i18n="hero.trial"
+                >14 gün ücretsiz deneme</a
+              >
+            </div>
+          </div>
+          <div class="hero-stage">
+            <div class="dial-preview" data-dial-preview></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="dials">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="dials.eyebrow">Yıldız özellik</span>
+            <h2 data-i18n="dials.title">Kadranlar</h2>
+            <p data-i18n="dials.lead">
+              Dersleriniz renkli bantlar olarak saat kadranında. Güne bakış bir bakışta;
+              stilini kaydırarak değiştirin — Gold Chrono, LED, dijital ve daha fazlası.
+            </p>
+          </div>
+          <div class="dials-showcase">
+            <div class="dials-panel">
+              <div class="dials-copy">
+                <ul class="dial-points">
+                  <li data-i18n="dials.p1">
+                    Günlük planlayıcı: günün randevuları kadran çevresinde.
+                  </li>
+                  <li data-i18n="dials.p2">
+                    Ana ekran ve kilit ekranı widget’ı seçtiğiniz kadranı gösterir.
+                  </li>
+                  <li data-i18n="dials.p3">
+                    Apple Watch: gününüz bilekte, ayrı hesap yok.
+                  </li>
+                </ul>
+              </div>
+              <div class="hero-stage" style="min-height: 300px; box-shadow: none">
+                <div class="dial-preview" data-dial-preview></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="features.eyebrow">Özellikler</span>
+            <h2 data-i18n="features.title">İşinizi taşıyan araçlar</h2>
+            <p data-i18n="features.lead">Verileriniz cihazınızda kalır; sade, hızlı ve reklamsız.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">◇</div>
+              <h3 data-i18n="feat.members.title">Üyelik ve müşteri</h3>
+              <p data-i18n="feat.members.body">
+                Öğrenci veya müşteri kayıtları, notlar, arşiv. Ders paketleri ve kutularla
+                takip.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">◈</div>
+              <h3 data-i18n="feat.payments.title">Ödeme ve gelir</h3>
+              <p data-i18n="feat.payments.body">
+                Tahsilatlar, aidatlar ve aylık gelir özeti. Kayıtlar telefonunuzda kalır.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">◎</div>
+              <h3 data-i18n="feat.measure.title">Boy, kilo, ölçüm</h3>
+              <p data-i18n="feat.measure.body">
+                Antrenör ve sağlık modunda yaş, boy, kilo ve çevre ölçüleri. Yalnızca bu
+                cihazda.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">▣</div>
+              <h3 data-i18n="feat.notes.title">Notlar ve ekler</h3>
+              <p data-i18n="feat.notes.body">
+                Ders notları; isteğe bağlı fotoğraf veya PDF. Dosyalar uygulamada, sunucuya
+                gitmez.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">⬡</div>
+              <h3 data-i18n="feat.modes.title">Yedi meslek modu</h3>
+              <p data-i18n="feat.modes.body">
+                Terimler mesleğe göre değişir: ders, seans, danışan, müvekkil… Akış aynı
+                kalır.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">▹</div>
+              <h3 data-i18n="feat.local.title">Yerel veri ve yedek</h3>
+              <p data-i18n="feat.local.body">
+                Bulut hesabı yok. Yedek zip’i siz kaydedersiniz; son 7 günün yerel kopyası da
+                tutulur.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">✦</div>
+              <h3 data-i18n="feat.wa.title">WhatsApp hatırlatma</h3>
+              <p data-i18n="feat.wa.body">
+                Numara ve şablon sizde; Byoshin mesajı hazırlar, gönderimi WhatsApp’ta siz
+                yaparsınız.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">◷</div>
+              <h3 data-i18n="feat.cal.title">Takvim eşitleme</h3>
+              <p data-i18n="feat.cal.body">
+                İsterseniz randevular cihaz takvimine yazılır. Kapatınca yönetilen
+                etkinlikler temizlenir.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">▦</div>
+              <h3 data-i18n="feat.report.title">Aylık PDF rapor</h3>
+              <p data-i18n="feat.report.body">
+                Gelir ve katılım özetini PDF olarak paylaşın; önizleme uygulamada.
+              </p>
+            </article>
+            <article class="feature-card">
+              <div class="icon" aria-hidden="true">✧</div>
+              <h3 data-i18n="feat.trial.title">14 gün deneme</h3>
+              <p data-i18n="feat.trial.body">
+                Pro kadranlar, Watch ve widget’ı ücretsiz deneyin; sonra mağazadan devam.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="professions">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="prof.eyebrow">Meslek</span>
+            <h2 data-i18n="prof.title">Yedi mod, aynı masa</h2>
+            <p data-i18n="prof.lead">
+              Ayarlardan mesleğinizi seçin. Yalnızca kelimeler değişir; kadran, takvim ve
+              kayıtlar ortaktır.
+            </p>
+          </div>
+          <div class="profession-row">
+            <span class="profession-chip" data-i18n="prof.trainer">Antrenör</span>
+            <span class="profession-chip" data-i18n="prof.teacher">Öğretmen</span>
+            <span class="profession-chip" data-i18n="prof.health">Sağlık</span>
+            <span class="profession-chip" data-i18n="prof.consultant">Danışman</span>
+            <span class="profession-chip" data-i18n="prof.lawyer">Avukat</span>
+            <span class="profession-chip" data-i18n="prof.freelance">Serbest</span>
+            <span class="profession-chip" data-i18n="prof.personal">Kişisel plan</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="measurements">
+        <div class="container">
+          <div class="measure-band">
+            <img
+              src="screenshots/measurements.jpg"
+              alt=""
+              width="720"
+              height="1560"
+              loading="lazy"
+            />
+            <div>
+              <span class="eyebrow" data-i18n="measure.eyebrow">Ölçümler</span>
+              <h2 data-i18n="measure.title">Vücut bilgisi, yerelde</h2>
+              <p data-i18n="measure.body">
+                Antrenör ve sağlık profesyonelleri ayarlardan vücut bilgisini açabilir.
+                Öğrenci sayfasında yaş, boy, kilo ve ölçüler; birimler dilinize veya metrik
+                / imperial tercihinize uyar. Hiçbiri Byoshin sunucusuna yüklenmez.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="gallery.eyebrow">Uygulama</span>
+            <h2 data-i18n="gallery.title">Ekranlar</h2>
+            <p data-i18n="gallery.lead">
+              Gerçek uygulama görüntüleri — dil seçiminize göre güncellenir.
+            </p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="shot">
+              <img
+                src="screenshots/dial-gold.jpg"
+                data-shot-tr="screenshots/dial-gold.jpg"
+                data-shot-en="screenshots/dial-gold-en.jpg"
+                alt=""
+                width="720"
+                height="1560"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong data-i18n="shot.dial">Altın kadran</strong>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <img
+                src="screenshots/widget.jpg"
+                alt=""
+                width="720"
+                height="1560"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong data-i18n="shot.widget">Widget</strong>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <img
+                src="screenshots/members.jpg"
+                alt=""
+                width="720"
+                height="1560"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong data-i18n="shot.members">Üyeler</strong>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <img
+                src="screenshots/payments.jpg"
+                alt=""
+                width="720"
+                height="1560"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong data-i18n="shot.payments">Ödemeler</strong>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <img
+                src="screenshots/measurements.jpg"
+                alt=""
+                width="720"
+                height="1560"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong data-i18n="shot.measure">Ölçümler</strong>
+              </figcaption>
+            </figure>
+            <figure class="shot">
+              <img
+                src="screenshots/dial-led.jpg"
+                alt=""
+                width="720"
+                height="1560"
+                loading="lazy"
+              />
+              <figcaption>
+                <strong data-i18n="shot.led">LED / dijital</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="trial">
+        <div class="container">
+          <div class="trial-band">
+            <div>
+              <span class="eyebrow" data-i18n="trial.eyebrow">Deneme</span>
+              <h2 data-i18n="trial.title">14 gün ücretsiz deneyin</h2>
+              <p data-i18n="trial.body">
+                App Store veya Google Play’den indirin; Pro’yu 14 gün kullanın. Kart yalnızca
+                abonelik seçerseniz istenir.
+              </p>
+            </div>
+            <div class="store-row" aria-label="Store badges">
+              <a class="store-badge" href="#" aria-disabled="true">
+                <small data-i18n="stores.soon">Yakında</small>
+                <strong data-i18n="stores.app">App Store’dan İndirin</strong>
+              </a>
+              <a class="store-badge" href="#" aria-disabled="true">
+                <small data-i18n="stores.soon">Yakında</small>
+                <strong data-i18n="stores.play">Google Play’den İndirin</strong>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="contact.eyebrow">İletişim</span>
+            <h2 data-i18n="contact.title">Yazın</h2>
+            <p data-i18n="contact.body">Destek, gizlilik veya iş birliği için e-posta.</p>
+          </div>
+          <div class="contact-card">
+            <a href="mailto:info@byoshin.com">info@byoshin.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div class="footer-links">
+          <a href="/privacy/" data-i18n="footer.privacy">Gizlilik Politikası</a>
+        </div>
+        <p data-i18n="footer.copy">© 2026 Byoshin. Tüm hakları saklıdır.</p>
+      </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/dial-preview.js"></script>
+  </body>
+</html>
