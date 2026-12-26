@@ -15,6 +15,7 @@
         "Antrenör, öğretmen, sağlıkçı, avukat, danışman ve serbest çalışanlar için üyelik, ödeme, ölçüm ve günlük plan. Saat kadranı şeklinde planlayıcı; Apple Watch ve widget ile yanınızda.",
       "hero.cta": "Kadranları görün",
       "hero.trial": "14 gün ücretsiz deneme",
+      "hero.play": "Google Play’den indir",
       "dials.eyebrow": "Yıldız özellik",
       "dials.title": "Kadranlar",
       "dials.lead":
@@ -112,6 +113,7 @@
         "For coaches, teachers, health pros, lawyers, consultants, and freelancers: memberships, payments, measurements, and the day ahead — on a clock-face planner, with Apple Watch and home-screen widgets.",
       "hero.cta": "See the dials",
       "hero.trial": "14-day free trial",
+      "hero.play": "Get it on Google Play",
       "dials.eyebrow": "Signature feature",
       "dials.title": "Dials",
       "dials.lead":

@@ -526,6 +526,38 @@ h3 {
   text-transform: uppercase;
 }
 
+/* Google Play download buttons */
+.play-icon {
+  width: 1.05em;
+  height: 1.15em;
+  flex: none;
+}
+
+.btn-play {
+  gap: 0.6rem;
+  box-shadow: 0 10px 30px rgba(201, 166, 107, 0.22);
+}
+
+.store-badge-play {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-color: rgba(201, 166, 107, 0.55);
+  background: linear-gradient(180deg, #ddc08a, #b8914f);
+  color: #1a140c;
+  transition: 0.2s ease;
+}
+
+.store-badge-play:hover {
+  filter: brightness(1.06);
+  color: #1a140c;
+}
+
+.store-badge-play .play-icon {
+  width: 1.5rem;
+  height: 1.65rem;
+}
+
 .store-badge strong {
   font-size: 1rem;
 }

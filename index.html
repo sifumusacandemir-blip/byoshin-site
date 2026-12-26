@@ -22,7 +22,7 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=3" />
+    <link rel="stylesheet" href="css/styles.css?v=4" />
   </head>
   <body>
     <header class="site-header">
@@ -59,7 +59,13 @@
               Watch ve widget ile yanınızda.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#dials" data-i18n="hero.cta"
+              <a
+                class="btn btn-primary btn-play"
+                href="https://play.google.com/store/apps/details?id=com.byoshin.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              ><svg class="play-icon" viewBox="0 0 24 26" aria-hidden="true" focusable="false"><path d="M1.6 1.2c-.4.4-.6 1-.6 1.8v20c0 .8.2 1.4.6 1.8l.1.1L13 13.1v-.3L1.7 1.1l-.1.1z" fill="#1a140c"/><path d="M16.8 16.9 13 13.1v-.3l3.8-3.8.1.1 4.5 2.6c1.3.7 1.3 1.9 0 2.7l-4.5 2.5h-.1z" fill="#1a140c" opacity=".72"/><path d="M16.9 16.8 13 12.9 1.6 24.3c.4.5 1.1.5 1.9.1l13.4-7.6" fill="#1a140c" opacity=".86"/><path d="M16.9 9.1 3.5 1.5C2.7 1 2 .1 1.6 1.6L13 12.9l3.9-3.8z" fill="#1a140c" opacity=".58"/></svg><span data-i18n="hero.play">Google Play’den indir</span></a>
+              <a class="btn btn-ghost" href="#dials" data-i18n="hero.cta"
                 >Kadranları görün</a
               >
               <a class="btn btn-ghost" href="#trial" data-i18n="hero.trial"
@@ -361,8 +367,13 @@
                 <small data-i18n="stores.soon">Yakında</small>
                 <strong data-i18n="stores.app">App Store’dan İndirin</strong>
               </a>
-              <a class="store-badge" href="#" aria-disabled="true">
-                <small data-i18n="stores.soon">Yakında</small>
+              <a
+                class="store-badge store-badge-play"
+                href="https://play.google.com/store/apps/details?id=com.byoshin.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="play-icon" viewBox="0 0 24 26" aria-hidden="true" focusable="false"><path d="M1.6 1.2c-.4.4-.6 1-.6 1.8v20c0 .8.2 1.4.6 1.8l.1.1L13 13.1v-.3L1.7 1.1l-.1.1z" fill="#1a140c"/><path d="M16.8 16.9 13 13.1v-.3l3.8-3.8.1.1 4.5 2.6c1.3.7 1.3 1.9 0 2.7l-4.5 2.5h-.1z" fill="#1a140c" opacity=".72"/><path d="M16.9 16.8 13 12.9 1.6 24.3c.4.5 1.1.5 1.9.1l13.4-7.6" fill="#1a140c" opacity=".86"/><path d="M16.9 9.1 3.5 1.5C2.7 1 2 .1 1.6 1.6L13 12.9l3.9-3.8z" fill="#1a140c" opacity=".58"/></svg>
                 <strong data-i18n="stores.play">Google Play’den İndirin</strong>
               </a>
             </div>
@@ -393,6 +404,6 @@
       </div>
     </footer>
 
-    <script src="js/i18n.js"></script>
+    <script src="js/i18n.js?v=4"></script>
   </body>
 </html>
